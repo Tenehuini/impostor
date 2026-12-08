@@ -2328,7 +2328,7 @@ const CATEGORIES = [
       'Todos en pedo',
       'Fernet con Coca Zero',
       'Vino tinto para todos',
-      'Alisa',
+      'Alita',
       'Joaco',
       'Martina',
       'Marcos',
